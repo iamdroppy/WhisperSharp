@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>WhisperSharp</RootNamespace>
+    <AssemblyName>WhisperSharp</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WhisperSharp.SelfTest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Windows: TorchSharp with bundled libtorch CUDA (large download, ~3 GB on first restore).
+         Runs on the GPU when an NVIDIA card is present; falls back to CPU otherwise. -->
+    <PackageReference Include="TorchSharp-cuda-windows" Version="0.106.0" Condition="$([MSBuild]::IsOSPlatform('Windows'))" />
+    <!-- Linux / macOS: CPU backend (used e.g. for CI and the self-test). -->
+    <PackageReference Include="TorchSharp-cpu" Version="0.106.0" Condition="!$([MSBuild]::IsOSPlatform('Windows'))" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>WhisperSharp.SelfTest</RootNamespace>
+    <AssemblyName>WhisperSharp.SelfTest</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\WhisperSharp\WhisperSharp.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+.vs/
+artifacts/
+models/
+*.safetensors
+*.bin
+*.wav
+!tests/**/*.wav

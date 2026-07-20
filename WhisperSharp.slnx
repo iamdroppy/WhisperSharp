@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WhisperSharp.Cli/WhisperSharp.Cli.csproj" />
+    <Project Path="src/WhisperSharp/WhisperSharp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WhisperSharp.SelfTest/WhisperSharp.SelfTest.csproj" />
+  </Folder>
+</Solution>
